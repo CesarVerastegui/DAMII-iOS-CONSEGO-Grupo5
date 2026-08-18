@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="UsuarioCell" rowHeight="96" id="KGk-u-Jjw" customClass="UsuarioCell" customModule="CONSEGO" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="360" height="96"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-u-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="360" height="96"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="crd-usr-vw">
+                        <rect key="frame" x="18" y="6" width="324" height="84"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ico-usr-vw">
+                                <rect key="frame" x="14" y="18" width="48" height="48"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="img-usr-avt">
+                                        <rect key="frame" x="10" y="10" width="28" height="28"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="28" id="avt-h-const"/>
+                                            <constraint firstAttribute="width" constant="28" id="avt-w-const"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="48" id="icvw-w-const"/>
+                                    <constraint firstAttribute="height" constant="48" id="icvw-h-const"/>
+                                    <constraint firstItem="img-usr-avt" firstAttribute="centerX" secondItem="ico-usr-vw" secondAttribute="centerX" id="icvw-cx"/>
+                                    <constraint firstItem="img-usr-avt" firstAttribute="centerY" secondItem="ico-usr-vw" secondAttribute="centerY" id="icvw-cy"/>
+                                </constraints>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="stk-usr-txt">
+                                <rect key="frame" x="74" y="14" width="166" height="56"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre Apellido" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-usr-nam">
+                                        <rect key="frame" x="0.0" y="0.0" width="166" height="19.333333333333332"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="email@consego.com" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-usr-eml">
+                                        <rect key="frame" x="0.0" y="22.333333333333336" width="166" height="15.666666666666664"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="• Rol del Usuario" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-usr-rol">
+                                        <rect key="frame" x="0.0" y="41" width="166" height="15"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bdg-usr-sta">
+                                <rect key="frame" x="248" y="14" width="62" height="22"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ACTIVO" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-usr-sta">
+                                        <rect key="frame" x="6" y="4" width="50" height="14"/>
+                                        <fontDescription key="fontDescription" type="system" weight="bold" pointSize="10"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="22" id="bdg-h-const"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="62" id="bdg-w-const"/>
+                                    <constraint firstItem="lbl-usr-sta" firstAttribute="leading" secondItem="bdg-usr-sta" secondAttribute="leading" constant="6" id="bdg-l-const"/>
+                                    <constraint firstAttribute="trailing" secondItem="lbl-usr-sta" secondAttribute="trailing" constant="6" id="bdg-r-const"/>
+                                    <constraint firstItem="lbl-usr-sta" firstAttribute="centerY" secondItem="bdg-usr-sta" secondAttribute="centerY" id="bdg-cy-const"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="84" id="crd-h-const"/>
+                            <constraint firstItem="ico-usr-vw" firstAttribute="leading" secondItem="crd-usr-vw" secondAttribute="leading" constant="14" id="crd-l-lead"/>
+                            <constraint firstItem="ico-usr-vw" firstAttribute="centerY" secondItem="crd-usr-vw" secondAttribute="centerY" id="crd-l-centy"/>
+                            <constraint firstItem="stk-usr-txt" firstAttribute="leading" secondItem="ico-usr-vw" secondAttribute="trailing" constant="12" id="crd-stk-lead"/>
+                            <constraint firstItem="stk-usr-txt" firstAttribute="centerY" secondItem="crd-usr-vw" secondAttribute="centerY" id="crd-stk-centy"/>
+                            <constraint firstItem="bdg-usr-sta" firstAttribute="leading" secondItem="stk-usr-txt" secondAttribute="trailing" constant="8" id="crd-bdg-lead"/>
+                            <constraint firstAttribute="trailing" secondItem="bdg-usr-sta" secondAttribute="trailing" constant="14" id="crd-bdg-trail"/>
+                            <constraint firstItem="bdg-usr-sta" firstAttribute="top" secondItem="crd-usr-vw" secondAttribute="top" constant="14" id="crd-bdg-top"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="crd-usr-vw" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="18" id="cl-lead"/>
+                    <constraint firstAttribute="trailing" secondItem="crd-usr-vw" secondAttribute="trailing" constant="18" id="cl-trail"/>
+                    <constraint firstItem="crd-usr-vw" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="cl-top"/>
+                    <constraint firstAttribute="bottom" secondItem="crd-usr-vw" secondAttribute="bottom" constant="6" id="cl-btm"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="avatarImageView" destination="img-usr-avt" id="out-img-avt"/>
+                <outlet property="cardView" destination="crd-usr-vw" id="out-crd-vw"/>
+                <outlet property="contentIconView" destination="ico-usr-vw" id="out-ico-vw"/>
+                <outlet property="emailLabel" destination="lbl-usr-eml" id="out-lbl-eml"/>
+                <outlet property="nameLabel" destination="lbl-usr-nam" id="out-lbl-nam"/>
+                <outlet property="rolLabel" destination="lbl-usr-rol" id="out-lbl-rol"/>
+                <outlet property="stateBadgeView" destination="bdg-usr-sta" id="out-bdg-sta"/>
+                <outlet property="stateLabel" destination="lbl-usr-sta" id="out-lbl-sta"/>
+            </connections>
+            <point key="canvasLocation" x="138.93129770992365" y="125"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2607843137254902" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

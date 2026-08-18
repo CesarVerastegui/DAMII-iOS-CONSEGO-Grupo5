@@ -1,0 +1,21 @@
+# Xcode
+.DS_Store
+*/.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+project.xcworkspace/xcuserdata/
+*.xcuserdatad/
+*.xcassets/**/Icon.png
+*.xcassets/**/Icon@2x.png
+*.xcassets/**/Icon@3x.png
+
+# User data
+xcuserdata/
+
+# Backend temporary files if present
+*.db
+*.db-shm
+*.db-wal
+bin/
+obj/
